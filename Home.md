@@ -24,3 +24,6 @@ A *destroy()* is a destructor-call. This will end the life-line.<br>
 A box surrounds every call made between *box name [condition]* and *end*.<br>
 An empty box surrounds the current object and has a width so that the name and condition fits inside.<br>
 With *else [condition]* alternatives can be placed in an *alt box* (or any other box if it makes sense to you).<br>
+
+## examples
+see [here](https://github.com/githolzer/UMLSequenzDiagramAid/wiki/examples)
