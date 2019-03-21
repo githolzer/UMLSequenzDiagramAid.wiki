@@ -29,3 +29,25 @@ r
 ```
 ![output](https://raw.githubusercontent.com/githolzer/UMLSequenzDiagramAid/master/img/ex1.png)
 
+## Actor etc.
+You can use a stick-man or a clock for the initial call. Just flip the switch by
+*`actor` for the stick-man
+*`clock` for the clock
+*`none` for neighter nor
+Here is an example:
+```
+objects:  a:A, someone
+actor
+a.humanLabour()
+	someone.dontDoItYourself()
+	r
+r
+none
+a.nobody()
+r
+clock
+a.ticktock()
+r
+```
+This code produces the following output:
+![exactor](https://user-images.githubusercontent.com/48748748/54768181-f2469880-4bfe-11e9-954c-e7b08bf9218d.png)
