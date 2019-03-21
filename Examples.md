@@ -1,5 +1,23 @@
 # Examples
-# Sending messages
+## Lifelines
+Lifelines can be generated with or without classes. Anonymous objects start with an underscore, so you can reference them to send messages. Multi-objects has square brackets after the name or the class.
+````
+objects:  a:A, _b:B, c, d[ ], e:E[ ]  
+```` 
+generates 4 life-lines: 
+1. `a` as an object of the class `A`
+1. an object of class `B` the name `_b` is only to send messages 
+1. `c` is an object without a given class
+1. `d[]` is a multi-object
+1. `e` is a multi-object from class `E`
+
+
+![output](https://user-images.githubusercontent.com/48748748/54767006-9ed34b00-4bfc-11e9-8067-3a50102285d6.png)
+
+
+
+
+## Sending messages
 A call starts at the current object. The message is send to the given object by `object.message`.  
 In the following example `theGui`-Object receives the `insert`-message. This calls while processing `theControl.process`, which returns `ok`.
 ```
