@@ -4,7 +4,7 @@ Lifelines can be generated with or without classes. Anonymous objects start with
 ````
 objects:  a:A, _b:B, c, d[ ], e:E[ ]  
 ```` 
-generates 4 life-lines: 
+generates the following life-lines: 
 1. `a` as an object of the class `A`
 1. an object of class `B` the name `_b` is only to send messages 
 1. `c` is an object without a given class
