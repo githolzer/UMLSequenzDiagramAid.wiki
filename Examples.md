@@ -31,9 +31,9 @@ r
 
 ## Actor etc.
 You can use a stick-man or a clock for the initial call. Just flip the switch by
-*`actor` for the stick-man
-*`clock` for the clock
-*`none` for neighter nor
+* `actor` for the stick-man
+* `clock` for the clock
+* `none` for neighter nor
 Here is an example:
 ```
 objects:  a:A, someone
