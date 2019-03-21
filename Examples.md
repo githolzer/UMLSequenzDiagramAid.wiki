@@ -9,4 +9,5 @@ theGui.insert("first", "last")
 	r ok
 r
 ```
-[[https://github.com/githolzer/UMLSequenzDiagramAid/img/ex1.png|alt=Output of example 1.]]
+![output](https://raw.githubusercontent.com/githolzer/UMLSequenzDiagramAid/master/img/ex1.png)
+
